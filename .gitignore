@@ -1,5 +1,13 @@
 venv/
+.venv/
 __pycache__/
 *.pyc
+.pytest_cache/
+
+data/raw/*
+data/clean/*
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+
 .env
 .ipynb_checkpoints/
