@@ -1,33 +1,29 @@
+
+# Python virtual environments
 venv/
 .venv/
-__pycache__/
-*.pyc
-.pytest_cache/
 
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Client raw and processed data
 data/raw/*
 data/clean/*
 !data/raw/.gitkeep
 !data/clean/.gitkeep
 
-.env
-.ipynb_checkpoints/
-
-# Client raw and processed data
-data/raw/
-data/clean/
-*.zip
-
-# Private farmer mapping
+# Private farmer/member mapping
 private/
 *.mapping.csv
 
-# Python environment
-venv/
-.venv/
-__pycache__/
-*.pyc
-
-# Environment and temporary files
-.env
-.pytest_cache/
-.ipynb_checkpoints/
+# Temporary and compressed files
+*.zip
+*.tmp
