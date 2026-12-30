@@ -11,3 +11,23 @@ data/clean/*
 
 .env
 .ipynb_checkpoints/
+
+# Client raw and processed data
+data/raw/
+data/clean/
+*.zip
+
+# Private farmer mapping
+private/
+*.mapping.csv
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment and temporary files
+.env
+.pytest_cache/
+.ipynb_checkpoints/
